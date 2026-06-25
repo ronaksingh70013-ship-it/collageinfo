@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Information Portal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+
+/* Main Layout */
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:250px;
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    position:sticky;
+    top:0;
+    height:100vh;
+}
+
+.sidebar h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:12px;
+    margin-bottom:10px;
+    background:#1e293b;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.sidebar li:hover{
+    background:#2563eb;
+}
+
+/* Content */
+
+.content{
+    flex:1;
+    padding:20px;
+}
+
+/* College Card */
+
+.college-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    margin-bottom:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.college-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    display:block;
+}
+
+.college-info{
+    padding:20px;
+}
+
+.college-info h2{
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+.college-info p{
+    color:#555;
+    line-height:1.7;
+}
+
+/* Details */
+
+.details{
+    margin-top:15px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.box{
+    background:#eef3ff;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+    height:auto;
+    position:relative;
+}
+
+.content{
+    padding:15px;
+}
+
+.details{
+    grid-template-columns:1fr;
+}
+
+.college-card img{
+    height:180px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2>Top Colleges</h2>
+
+<ul>
+<li>Parul University</li>
+<li>MS University</li>
+<li>Nirma University</li>
+<li>DAIICT</li>
+<li>IIT Gandhinagar</li>
+<li>KPGU University</li>
+</ul>
+
+</div>
+
+<!-- Content -->
+
+<div class="content">
+
+<!-- College 1 -->
+
+<div class="college-card">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200" alt="College">
+
+<div class="college-info">
+<h2>Parul University</h2>
+
+<p>
+Parul University is a leading private university located in Vadodara,
+offering Engineering, Medical, Pharmacy, Management and Design programs.
+</p>
+
+<div class="details">
+<div class="box">Vadodara</div>
+<div class="box">NAAC A++</div>
+<div class="box">100+ Courses</div>
+</div>
+
+</div>
+</div>
+
+<!-- College 2 -->
+
+<div class="college-card">
+<img src="img.png/download (2).jpg" alt="College">
+
+<div class="college-info">
+<h2>MS University</h2>
+
+<p>
+One of Gujarat's most prestigious government universities with a rich
+academic history and diverse programs.
+</p>
+
+<div class="details">
+<div class="box">Vadodara</div>
+<div class="box">Government</div>
+<div class="box">1949</div>
+</div>
+
+</div>
+</div>
+
+<!-- College 3 -->
+
+<div class="college-card">
+<img src="img.png/nirma.jpg" alt="College">
+
+<div class="college-info">
+<h2>Nirma University</h2>
+
+<p>
+Known for quality education in Engineering, Management, Law and Pharmacy
+with excellent placement records.
+</p>
+
+<div class="details">
+<div class="box">Ahmedabad</div>
+<div class="box">NAAC A+</div>
+<div class="box">Top Placements</div>
+</div>
+
+</div>
+</div>
+
+<!-- College 4 -->
+
+<div class="college-card">
+<img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=1200" alt="College">
+
+<div class="college-info">
+<h2>DAIICT</h2>
+
+<p>
+Specialized ICT institute offering world-class education in Information
+Technology and Computer Science.
+</p>
+
+<div class="details">
+<div class="box">Gandhinagar</div>
+<div class="box">ICT Focused</div>
+<div class="box">Research Based</div>
+</div>
+
+</div>
+</div>
+
+<!-- College 5 -->
+
+<div class="college-card">
+<img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=1200" alt="College">
+
+<div class="college-info">
+<h2>IIT Gandhinagar</h2>
+
+<p>
+Premier institute of national importance offering top engineering and
+science programs.
+</p>
+
+<div class="details">
+<div class="box">Gandhinagar</div>
+<div class="box">IIT</div>
+<div class="box">Top Ranking</div>
+</div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
